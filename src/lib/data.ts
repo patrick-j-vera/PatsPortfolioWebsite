@@ -123,12 +123,12 @@ export const experiencesData: OrganizationExperience[] = [
 
 export const featuredProjectsData: FeaturedProject[] = [
   {
-    title: "Stewards HOA - An Open Source HOA Management Platform",
+    title: "Stewards HOA - HOA Platform",
     description:
-      "A platform that bridges the gap between volunteers and local organizations in need. Features real-time matching, event coordination, and impact tracking to maximize community benefit.",
-    tech: ["React", "Node.js", "PostgreSQL", "Socket.io", "Mapbox"],
-    external: "https://stewardshoaplatform.com/",
-    image: "/images/project-placeholder.svg",
+      "A platform specifically for NJ HOA communities that gives small to medium HOA community leaders the tools to manage their communities more efficiently and effectively. Features include online payments, document management, communication tools, and a resident portal.",
+    tech: ["React 19", "TypeScript", "Prisma + Neon", "better-auth"],
+    external: "https://stewardshoa.com/",
+    image: "/images/stewardshoa-landingpage.png",
   },
   {
     title: "Wellness E-commerce Website",
@@ -139,11 +139,12 @@ export const featuredProjectsData: FeaturedProject[] = [
     image: "/images/wellness-by-tiara.png",
   },
   {
-    title: "Holmdel Mews - A community history website",
+    title: "Engineer the Sale Portfolio",
     description:
-      "A webapp that documents and shares the history of the Holmdel Mews Community. Features historical archives, interactive maps, and community stories. Access to all the documents is behind provided credentials.",
-    tech: ["TypeScript", "React", "Firebase", "Tailwind CSS"],
-    image: "/images/project-placeholder.svg",
+      "A website dedicated to GTM engineering work. It serves as a portfolio of GTM engineering projects, a blog for sharing insights and best practices, and a resource hub for sales engineers looking to level up their technical skills.",
+    tech: ["Web3Forms", "Vercel", "HTML", "Tailwind CSS"],
+    external: "https://engineerthesale.com",
+    image: "/images/engineer-the-sale-landingpage.png",
   },
 ];
 
