@@ -17,7 +17,7 @@ export default function TechnicalBackground() {
 
         <ul className="flex flex-wrap gap-2 mb-12">
           {technicalBackgroundData.skills.map((skill) => (
-            <li key={skill}>
+            <li key={skill} className="shrink-0">
               <SkillTag>{skill}</SkillTag>
             </li>
           ))}

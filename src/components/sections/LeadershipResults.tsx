@@ -17,9 +17,9 @@ export default function LeadershipResults() {
           {leadershipResultsData.map((result) => (
             <div
               key={result.value}
-              className="bg-warm-surface rounded-lg p-6 shadow-sm"
+              className="bg-warm-surface rounded-lg p-4 md:p-6 shadow-sm"
             >
-              <p className="font-serif text-3xl md:text-4xl font-bold text-honey leading-tight">
+              <p className="font-serif text-2xl md:text-4xl font-bold text-honey leading-tight whitespace-nowrap">
                 {result.value}
               </p>
               <p className="text-bark-light text-sm leading-relaxed mt-3">

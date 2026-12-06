@@ -1,0 +1,6 @@
+# Per-repo no-mistakes overrides for this static Next.js portfolio site.
+# Declaring the commands keeps the Test and Lint steps running deterministic
+# commands instead of spawning an agent to discover how to test.
+commands:
+  lint: npm run lint
+  test: npm run build
