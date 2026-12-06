@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { Logo } from "@/components/icons";
 import Menu from "./Menu";
@@ -10,6 +10,7 @@ import { ANIMATION } from "@/lib/constants";
 
 export default function Nav() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
   const { scrollDirection, scrolledToTop } = useScrollDirection();
   const shouldReduceMotion = useReducedMotion();
 
@@ -25,7 +26,7 @@ export default function Nav() {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-40 h-20 px-6 md:px-12 flex items-center justify-between bg-warm-white/90 backdrop-blur-sm transition-transform duration-300 ${
+        className={`fixed top-0 left-0 right-0 z-[45] h-20 px-6 md:px-12 flex items-center justify-between bg-warm-white/90 backdrop-blur-sm transition-transform duration-300 ${
           navVisible ? "translate-y-0" : "-translate-y-full"
         } ${scrolledToTop ? "" : "shadow-sm"}`}
       >
@@ -63,6 +64,7 @@ export default function Nav() {
         </nav>
 
         <motion.button
+          ref={menuButtonRef}
           className="lg:hidden relative z-50 flex flex-col justify-center items-center w-10 h-10 gap-1.5"
           onClick={() => setMenuOpen((prev) => !prev)}
           aria-label={menuOpen ? "Close menu" : "Open menu"}
@@ -89,7 +91,7 @@ export default function Nav() {
         </motion.button>
       </header>
 
-      <Menu isOpen={menuOpen} onClose={() => setMenuOpen(false)} />
+      <Menu isOpen={menuOpen} onClose={() => setMenuOpen(false)} toggleRef={menuButtonRef} />
     </>
   );
 }

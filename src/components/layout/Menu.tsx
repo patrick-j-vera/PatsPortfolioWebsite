@@ -1,20 +1,27 @@
 "use client";
 
-import { useRef, useCallback } from "react";
+import { useRef, useCallback, type RefObject } from "react";
 import useOnClickOutside from "@/hooks/useOnClickOutside";
 import { navLinks } from "@/lib/config";
 
 interface MenuProps {
   isOpen: boolean;
   onClose: () => void;
+  toggleRef?: RefObject<HTMLButtonElement | null>;
 }
 
-export default function Menu({ isOpen, onClose }: MenuProps) {
+export default function Menu({ isOpen, onClose, toggleRef }: MenuProps) {
   const menuRef = useRef<HTMLDivElement>(null);
 
-  const handleClose = useCallback(() => {
-    if (isOpen) onClose();
-  }, [isOpen, onClose]);
+  const handleClose = useCallback(
+    (event: MouseEvent | TouchEvent) => {
+      if (!isOpen) return;
+      const target = event.target as Node | null;
+      if (target && toggleRef?.current?.contains(target)) return;
+      onClose();
+    },
+    [isOpen, onClose, toggleRef]
+  );
 
   useOnClickOutside(menuRef, handleClose);
 
