@@ -3,7 +3,6 @@
 import Image from "next/image";
 import ScrollReveal from "@/components/animation/ScrollReveal";
 import SectionHeading from "@/components/ui/SectionHeading";
-import SkillTag from "@/components/ui/SkillTag";
 import { myStoryData } from "@/lib/data";
 
 export default function MyStory() {
@@ -13,7 +12,7 @@ export default function MyStory() {
       className="py-24 px-6 md:px-12 lg:px-24 max-w-5xl mx-auto"
     >
       <ScrollReveal>
-        <SectionHeading number="01" title="My Story" />
+        <SectionHeading number="04" title="My Story" />
 
         <div className="grid md:grid-cols-3 gap-12">
           <div className="md:col-span-2 space-y-4">
@@ -22,16 +21,6 @@ export default function MyStory() {
                 {p}
               </p>
             ))}
-
-            <div className="pt-4">
-              <ul className="grid grid-cols-2 gap-x-4 gap-y-2">
-                {myStoryData.skills.map((skill) => (
-                  <li key={skill}>
-                    <SkillTag>{skill}</SkillTag>
-                  </li>
-                ))}
-              </ul>
-            </div>
           </div>
 
           <div className="md:col-span-1 flex justify-center">

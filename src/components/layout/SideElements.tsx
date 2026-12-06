@@ -33,7 +33,7 @@ export default function SideElements() {
               href={link.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-bark-light hover:text-honey hover:-translate-y-0.5 transition-all duration-200"
+              className="text-bark-light hover:text-honey-dark hover:-translate-y-0.5 transition-all duration-200"
               aria-label={link.name}
             >
               {Icon && <Icon />}
@@ -55,7 +55,7 @@ export default function SideElements() {
       >
         <a
           href={`mailto:${email}`}
-          className="font-mono text-sm text-bark-light hover:text-honey hover:-translate-y-0.5 transition-all duration-200"
+          className="font-mono text-sm text-bark-light hover:text-honey-dark hover:-translate-y-0.5 transition-all duration-200"
           style={{ writingMode: "vertical-rl" }}
         >
           {email}

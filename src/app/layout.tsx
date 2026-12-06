@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Source_Sans_3, JetBrains_Mono } from "next/font/google";
+import { siteMetadata } from "@/lib/config";
 import "./globals.css";
 
 const playfairDisplay = Playfair_Display({
@@ -21,9 +22,20 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Patrick Vera | Giving More Than I Receive",
-  description:
-    "Patrick Vera's personal portfolio — showcasing initiatives, impact, and contributions toward making the world a better place.",
+  title: siteMetadata.title,
+  description: siteMetadata.description,
+  openGraph: {
+    title: siteMetadata.title,
+    description: siteMetadata.description,
+    url: siteMetadata.siteUrl,
+    siteName: "Patrick Vera",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: siteMetadata.title,
+    description: siteMetadata.description,
+  },
 };
 
 export default function RootLayout({

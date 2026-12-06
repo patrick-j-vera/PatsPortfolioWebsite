@@ -20,9 +20,10 @@ export const ANIMATION = {
 // Section IDs
 export const SECTION_IDS = {
   hero: "hero",
+  leadershipResults: "leadership-results",
+  experience: "experience",
+  caseStudies: "case-studies",
   myStory: "my-story",
-  impact: "impact",
-  initiatives: "initiatives",
-  contributions: "contributions",
+  technicalBackground: "technical-background",
   connect: "connect",
 } as const;
