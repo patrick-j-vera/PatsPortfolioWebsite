@@ -16,7 +16,7 @@ export default function Connect() {
       className="py-24 px-6 md:px-12 lg:px-24 max-w-2xl mx-auto text-center"
     >
       <ScrollReveal>
-        <p className="font-mono text-honey text-base mb-4">06.</p>
+        <p className="font-mono text-honey-dark text-base mb-4">06.</p>
 
         <h2 className="font-serif text-4xl md:text-5xl font-bold text-bark mb-6">
           {connectData.heading}
@@ -36,7 +36,7 @@ export default function Connect() {
               href={linkedIn.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 border border-honey text-honey font-mono rounded px-8 py-4 text-base hover:bg-honey-subtle transition-colors"
+              className="inline-flex items-center gap-2 border border-honey-dark text-honey-dark font-mono rounded px-8 py-4 text-base hover:bg-honey-subtle transition-colors"
             >
               <IconLinkedin className="h-5 w-5" />
               LinkedIn
@@ -49,7 +49,7 @@ export default function Connect() {
             href={github.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 text-sm text-bark-muted hover:text-honey transition-colors mt-8"
+            className="inline-flex items-center gap-2 text-sm text-bark-muted hover:text-honey-dark transition-colors mt-8"
           >
             <IconGithub className="h-4 w-4" />
             GitHub

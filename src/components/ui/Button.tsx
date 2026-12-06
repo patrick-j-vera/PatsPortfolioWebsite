@@ -20,7 +20,7 @@ export default function Button({
   } ${
     variant === "primary"
       ? "bg-honey text-warm-white hover:bg-honey-light"
-      : "border border-honey text-honey hover:bg-honey-subtle"
+      : "border border-honey-dark text-honey-dark hover:bg-honey-subtle"
   } ${className}`;
 
   if (href) {

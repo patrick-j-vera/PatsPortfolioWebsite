@@ -23,7 +23,7 @@ export default function Hero() {
 
         <motion.h2
           variants={staggerChildVariant}
-          className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-honey leading-tight mt-4"
+          className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-honey-dark leading-tight mt-4"
         >
           {heroData.headline}
         </motion.h2>

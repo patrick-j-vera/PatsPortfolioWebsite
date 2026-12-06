@@ -29,7 +29,7 @@ export default function TechnicalBackground() {
               key={project.title}
               className="group bg-warm-surface rounded-lg p-6 shadow-sm hover:translate-y-[-5px] transition-all duration-300 hover:shadow-md"
             >
-              <h3 className="text-lg font-serif font-bold text-bark mb-3 group-hover:text-honey transition-colors">
+              <h3 className="text-lg font-serif font-bold text-bark mb-3 group-hover:text-honey-dark transition-colors">
                 {project.external ? (
                   <a
                     href={project.external}
@@ -53,7 +53,7 @@ export default function TechnicalBackground() {
                     href={project.external}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-bark-light hover:text-honey transition-colors"
+                    className="text-bark-light hover:text-honey-dark transition-colors"
                     aria-label={`Visit ${project.title}`}
                   >
                     <IconExternal className="h-5 w-5" />

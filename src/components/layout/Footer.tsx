@@ -21,7 +21,7 @@ export default function Footer() {
               href={link.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-bark-light hover:text-honey transition-colors -translate-y-0.5 hover:-translate-y-1"
+              className="text-bark-light hover:text-honey-dark transition-colors -translate-y-0.5 hover:-translate-y-1"
               aria-label={link.name}
             >
               {Icon && <Icon />}
@@ -34,7 +34,7 @@ export default function Footer() {
         href="https://github.com/patrick-j-vera"
         target="_blank"
         rel="noopener noreferrer"
-        className="text-sm font-mono hover:text-honey transition-colors"
+        className="text-sm font-mono hover:text-honey-dark transition-colors"
       >
         Built by Patrick Vera
       </a>

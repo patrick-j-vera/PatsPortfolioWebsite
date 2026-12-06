@@ -22,7 +22,7 @@ export default function CaseStudies() {
               <h3 className="text-xl font-serif font-bold text-bark mb-1">
                 {study.title}
               </h3>
-              <p className="font-mono text-sm text-honey mb-6">
+              <p className="font-mono text-sm text-honey-dark mb-6">
                 {study.organization}
               </p>
 

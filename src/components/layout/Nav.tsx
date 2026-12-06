@@ -45,7 +45,7 @@ export default function Nav() {
             <motion.a
               key={link.name}
               href={link.url}
-              className="text-sm text-bark-light hover:text-honey transition-colors"
+              className="text-sm text-bark-light hover:text-honey-dark transition-colors"
               initial={shouldReduceMotion ? {} : { opacity: 0, y: -10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{
@@ -55,7 +55,7 @@ export default function Nav() {
                   : ANIMATION.delayChildren + i * 0.1,
               }}
             >
-              <span className="font-mono text-honey text-xs mr-1">
+              <span className="font-mono text-honey-dark text-xs mr-1">
                 {link.number}.
               </span>
               {link.name}

@@ -28,7 +28,7 @@ export default function Experience() {
                   href={entry.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-honey transition-colors"
+                  className="hover:text-honey-dark transition-colors"
                 >
                   {entry.organization}
                 </a>

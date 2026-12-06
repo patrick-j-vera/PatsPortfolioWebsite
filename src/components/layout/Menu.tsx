@@ -50,10 +50,10 @@ export default function Menu({ isOpen, onClose, toggleRef }: MenuProps) {
             <a
               key={link.name}
               href={link.url}
-              className="text-bark text-lg hover:text-honey transition-colors text-center"
+              className="text-bark text-lg hover:text-honey-dark transition-colors text-center"
               onClick={onClose}
             >
-              <span className="block font-mono text-honey text-sm mb-1">
+              <span className="block font-mono text-honey-dark text-sm mb-1">
                 {link.number}.
               </span>
               {link.name}
