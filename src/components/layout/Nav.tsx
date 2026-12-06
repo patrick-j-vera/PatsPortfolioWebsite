@@ -39,7 +39,7 @@ export default function Nav() {
           <Logo />
         </motion.a>
 
-        <nav className="hidden md:flex items-center gap-8" aria-label="Primary">
+        <nav className="hidden lg:flex items-center gap-6" aria-label="Primary">
           {navLinks.map((link, i) => (
             <motion.a
               key={link.name}
@@ -63,7 +63,7 @@ export default function Nav() {
         </nav>
 
         <motion.button
-          className="md:hidden relative z-50 flex flex-col justify-center items-center w-10 h-10 gap-1.5"
+          className="lg:hidden relative z-50 flex flex-col justify-center items-center w-10 h-10 gap-1.5"
           onClick={() => setMenuOpen((prev) => !prev)}
           aria-label={menuOpen ? "Close menu" : "Open menu"}
           aria-expanded={menuOpen}

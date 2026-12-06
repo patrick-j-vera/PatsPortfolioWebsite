@@ -10,31 +10,35 @@ export interface SocialLink {
   icon: string;
 }
 
-export interface Role {
+export interface LeadershipResult {
+  value: string;
+  label: string;
+}
+
+export interface ExperienceRole {
   title: string;
   range: string;
-  points: string[];
+  description: string;
 }
 
-export interface OrganizationExperience {
+export interface ExperienceEntry {
   organization: string;
-  url: string;
-  roles: Role[];
+  url?: string;
+  range?: string;
+  roles: ExperienceRole[];
 }
 
-export interface FeaturedProject {
+export interface CaseStudy {
   title: string;
-  description: string;
-  tech: string[];
-  github?: string;
-  external?: string;
-  image: string;
+  organization: string;
+  challenge: string;
+  role: string;
+  result: string;
 }
 
-export interface Project {
+export interface TechnicalProject {
   title: string;
   description: string;
-  tech: string[];
-  github?: string;
   external?: string;
+  github?: string;
 }

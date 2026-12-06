@@ -22,7 +22,7 @@ export default function Menu({ isOpen, onClose }: MenuProps) {
     <>
       {/* Backdrop */}
       <div
-        className={`fixed inset-0 z-40 bg-bark/40 backdrop-blur-sm transition-opacity duration-300 md:hidden ${
+        className={`fixed inset-0 z-40 bg-bark/40 backdrop-blur-sm transition-opacity duration-300 lg:hidden ${
           isOpen ? "opacity-100" : "opacity-0 pointer-events-none"
         }`}
         aria-hidden="true"
@@ -31,7 +31,7 @@ export default function Menu({ isOpen, onClose }: MenuProps) {
       {/* Slide-out panel */}
       <aside
         ref={menuRef}
-        className={`fixed top-0 right-0 z-40 h-full w-[min(75vw,320px)] bg-warm-sand shadow-xl flex flex-col items-center justify-center gap-8 transition-transform duration-300 md:hidden ${
+        className={`fixed top-0 right-0 z-40 h-full w-[min(75vw,320px)] bg-warm-sand shadow-xl flex flex-col items-center justify-center gap-8 transition-transform duration-300 lg:hidden ${
           isOpen ? "translate-x-0" : "translate-x-full"
         }`}
         aria-label="Mobile navigation"
