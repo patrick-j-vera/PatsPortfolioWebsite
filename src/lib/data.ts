@@ -7,9 +7,10 @@ import {
 
 export const heroData = {
   name: "Patrick Vera",
-  headline: "I lead people and projects that fix messy systems.",
+  headline:
+    "I lead people and projects - from messy systems to clear deliverable.",
   subheadline:
-    "Hardware and software engineer supporting work at an Air Force base, with 11 years at Bloomberg behind me.",
+    "Problem-solver and organizer - with over 14 years spanning sales, management, and engineering.",
   primaryCta: {
     label: "See my results",
     url: "#leadership-results",
@@ -23,19 +24,19 @@ export const heroData = {
 export const leadershipResultsData: LeadershipResult[] = [
   {
     value: "$250M+",
-    label: "Valuation discrepancies resolved during an acquisition",
+    label: "Portfolio valuation discrepancies resolved",
   },
   {
     value: "11 years",
     label: "At Bloomberg across engineering, product and client roles",
   },
   {
-    value: "Up to 60",
+    value: "60+",
     label: "Employees coordinated as a general manager",
   },
   {
     value: "$100K",
-    label: "Delinquent dues recovered",
+    label: "Recovered uncollected payments",
   },
 ];
 
@@ -44,10 +45,10 @@ export const experiencesData: ExperienceEntry[] = [
     organization: "STS Systems Defense",
     roles: [
       {
-        title: "Hardware/Software Engineer",
+        title: "Senior Hardware/Software Engineer",
         range: "June 2026 — Present",
         description:
-          "Work on hardware and software challenges at an Air Force base, using both modern and older technologies and filling gaps where the team needs support.",
+          "Work on hardware and software challenges at an Air Force base, using both modern and older technologies.",
       },
     ],
   },
@@ -57,7 +58,7 @@ export const experiencesData: ExperienceEntry[] = [
     range: "2014 — 2025",
     roles: [
       {
-        title: "Order Exception Management",
+        title: "Senior Software Engineer, Order Exception Management",
         range: "June 2024 — December 2025",
         description:
           "Modernized order-management workflows used daily in high-volume trading, improving reliability, performance and delivery speed.",
@@ -69,7 +70,7 @@ export const experiencesData: ExperienceEntry[] = [
           "Delivered data intake and internal tools for a platform connecting portfolio managers, authorized participants and custodians.",
       },
       {
-        title: "Technical Systems Analyst, Acquisition Support",
+        title: "Fixed Income Portfolio Specialist, Acquisition Support",
         range: "February 2018 — June 2019",
         description:
           "Reconciled two portfolio systems and translated findings into engineering and product changes.",
@@ -91,10 +92,10 @@ export const experiencesData: ExperienceEntry[] = [
     organization: "Easier HOA Management",
     roles: [
       {
-        title: "General Manager / Community Managing Agent",
+        title: "Community Manager",
         range: "May 2024 — Present",
         description:
-          "Managed a $200K+ annual budget, recovered $100K in delinquent payments and moved homeowners online.",
+          "Managed a $200K+ annual budget, recovered $100K in delinquent payments and modernizing homeowner experience.",
       },
     ],
   },
@@ -117,31 +118,34 @@ export const caseStudiesData: CaseStudy[] = [
     title: "Firm-wide UX consistency",
     organization: "Bloomberg",
     challenge:
-      "Inconsistent interfaces, with a six-month target and no slowdown to product delivery.",
-    role: "Product Experience Lead. Helped define a consistency checklist, guided teams and led development of a reusable \u201cupdate\u201d pattern.",
-    result: "The initiative hit its target and led to a dedicated firm-wide team.",
+      "Inconsistent interfaces lead to customer frustration and caused difficult with adoption and retention. An aggressive six-month target was set with the condition that it not slowdown product delivery.",
+    role: "Product Experience Lead",
+    result:
+      "We hit 95% UX consistency with 3 days to spare. While the focus was on improving the user experience, we found great success in collaborating with engineers to standardize the UX-compliant widgets and processes in the engineering toolkit, making compliant design easy.",
   },
   {
     title: "Acquisition integration",
     organization: "Bloomberg",
     challenge:
-      "Two portfolio systems produced different results, threatening an $800M acquisition.",
-    role: "Analyzed the differences and partnered with engineering and product on fixes.",
-    result: "Helped resolve more than $250M in valuation discrepancies.",
+      "An acquisition required two portfolio systems to be reconciled. However they produced different results, threatening an $800M acquisition.",
+    role: "Fixed Income Portfolio Specialist, Acquisition Support",
+    result:
+      "By resolving the more than $250M in valuation discrepancies, the acquisition could proceed. Many issues were brought up to both engineering teams and many unknown issues were corrected. C-suite was regularly informed through weekly meetings.",
   },
   {
     title: "HOA turnaround",
     organization: "Easier HOA Management",
-    challenge: "Unpaid dues and weak financial discipline.",
-    role: "General Manager.",
-    result: "Recovered $100K and moved the community to an online platform.",
+    challenge:
+      "Poor previous management left a community with poor records, uncollected HOA dues, and unpaid vendors.",
+    role: "General Manager",
+    result:
+      "Community set on the correct course. An online platform was implemented, regular meetings were held, unpaid vendors were addressed, and a large majority of uncollected HOA dues were paid.",
   },
 ];
 
 export const myStoryData = {
   paragraphs: [
-    "Every interaction is an opportunity to leave things better than I found them. I\u2019ve done that across customer service, sales, team leadership, UX design, and engineering, learning to collaborate with both technical and non-technical teams. I care about building intuitive experiences that work for people of every background.",
-    "Beyond engineering, I like developing people and communities \u2014 troubleshooting client challenges, automating workflows, and building agreement across stakeholders. I spent two years volunteering with a church mission in Argentina, and I speak Spanish. That time shaped how I listen, serve, and take ownership of results.",
+    "I learned early on that I enjoy working with people and solving complex problems. I\u2019ve done that across customer service, sales, team leadership, UX design, and engineering, learning to collaborate with both technical and non-technical teams. I care about building intuitive experiences that work for people of every background.",
   ],
 };
 
@@ -168,6 +172,12 @@ export const technicalBackgroundData = {
 };
 
 export const technicalProjectsData: TechnicalProject[] = [
+  {
+    title: "WhatWasThatNow: See Who Said What, and When",
+    description:
+      "Open-source project that contextualizes a large collection of documents to make interacting with an LLM easier.",
+    external: "https://github.com/patrick-j-vera/WhatWasThatNow",
+  },
   {
     title: "Stewards HOA \u2014 HOA Platform",
     description:
