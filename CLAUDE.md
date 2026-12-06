@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Patrick Vera's personal portfolio website. The project is in its initial stage — no tech stack or source code has been established yet.
+Patrick Vera's personal portfolio website, built with Next.js, TypeScript, Tailwind CSS, and Framer Motion.
 
 ## Repository
 
